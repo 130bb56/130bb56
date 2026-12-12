@@ -1,0 +1,5 @@
+Hi, I am an upcoming MS student at Yonsei University.
+
+My interests are LLM Inference Optimization, Kernel-Serving Co-design, ML Compilers for Heterogeneous Accelerators, and HW-SW Co-design.
+
+Contact: 130bb56 (at) gmail.com
